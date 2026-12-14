@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Page Lens",
+  "version": "1.0.0",
+  "description": "Анализ страниц, изолированный Shadow DOM-виджет и заметки по доменам.",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Page Lens"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
