@@ -174,7 +174,7 @@
         color:white; display:grid; place-items:center; font-size:12px; }
       button {
         border:0; border-radius:7px; padding:7px 10px; cursor:pointer;
-        background:#2563eb; color:#fff; font:600 12px/1.2 inherit;
+        background:#2563eb; color:#fff; font:inherit; font-size:12px; font-weight:600;
       }
       button.secondary { background:#e9eef8; color:#24324a; }
       button.icon { padding:5px 8px; background:transparent; color:#334155; font-size:16px; }
@@ -190,7 +190,7 @@
       textarea {
         display:block; width:100%; min-height:68px; resize:vertical; padding:8px;
         border:1px solid #cbd5e1; border-radius:8px; background:#fff; color:#172033;
-        font: 12px/1.4 inherit;
+        font:inherit; font-size:12px; line-height:1.4;
       }
       .note-actions { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:6px; }
       .status { min-height:16px; color:#15803d; font-size:11px; }
