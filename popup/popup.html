@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand-mark">PL</div>
+      <div><h1>Page Lens</h1><p>Инспектор веб-страниц</p></div>
+    </header>
+
+    <section id="availability" class="notice" role="status">Проверяем текущую страницу…</section>
+
+    <section id="pageSection" hidden>
+      <div class="section-heading"><h2>Текущая страница</h2><span id="hostname" class="domain"></span></div>
+      <div id="stats" class="stats-grid"></div>
+      <div class="controls">
+        <button id="widgetButton" class="primary" type="button">Скрыть виджет</button>
+        <label class="check"><input id="headingsToggle" type="checkbox"> Подсветить заголовки</label>
+        <label class="check"><input id="imagesToggle" type="checkbox"> Подсветить img без alt</label>
+      </div>
+    </section>
+
+    <section class="notes-section">
+      <div class="section-heading"><h2>Сохранённые заметки</h2><button id="reloadNotes" class="link-button" type="button">Обновить</button></div>
+      <div id="notes" class="notes-list"><p class="muted">Загрузка заметок…</p></div>
+    </section>
+    <footer>Данные заметок хранятся локально в браузере.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
